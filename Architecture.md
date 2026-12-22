@@ -1,5 +1,3 @@
-# Architecture
-
 [Türkçe](Mimari)
 
 The app has no server of its own; it talks directly to tahribat.com.

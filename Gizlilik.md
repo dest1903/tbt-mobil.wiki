@@ -1,5 +1,3 @@
-# Gizlilik ve güvenlik
-
 [English](Privacy)
 
 **Kısaca:** uygulamanın kendi sunucusu yoktur, reklam ve istatistik kodu içermez, şifreni görmez.

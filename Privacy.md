@@ -1,5 +1,3 @@
-# Privacy and security
-
 [Türkçe](Gizlilik)
 
 **In short:** the app has no server of its own, contains no advertising or analytics code, and never sees your password.

@@ -4,12 +4,12 @@
 
 **Türkçe**
 - [Kurulum](Kurulum)
-- [Kullanım](Kullanim)
+- [Kullanım](Kullan%C4%B1m)
 - [Sorun giderme](Sorun-Giderme)
 - [Gizlilik ve güvenlik](Gizlilik)
-- [Geliştirme](Gelistirme)
+- [Geliştirme](Geli%C5%9Ftirme)
 - [Mimari](Mimari)
-- [Yayınlama](Yayinlama)
+- [Yayınlama](Yay%C4%B1nlama)
 
 **English**
 - [Installation](Installation)

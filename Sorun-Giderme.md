@@ -1,5 +1,3 @@
-# Sorun giderme
-
 [English](Troubleshooting)
 
 ## Kurulum

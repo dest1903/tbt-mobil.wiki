@@ -1,6 +1,4 @@
-# Development
-
-[Türkçe](Gelistirme)
+[Türkçe](Geli%C5%9Ftirme)
 
 ## Requirements
 

@@ -24,15 +24,15 @@
 | Kullanıcılar için | |
 | --- | --- |
 | [Kurulum](Kurulum) | Android ve iPhone'a yükleme, güncelleme, kaldırma |
-| [Kullanım](Kullanim) | Sekmeler, yazma, mesajlaşma, Reels, bildirimler |
+| [Kullanım](Kullan%C4%B1m) | Sekmeler, yazma, mesajlaşma, Reels, bildirimler |
 | [Sorun giderme](Sorun-Giderme) | Sık karşılaşılan durumlar ve çözümleri |
 | [Gizlilik ve güvenlik](Gizlilik) | Hangi veri nerede tutulur, uygulama nereye bağlanır |
 
 | Geliştiriciler için | |
 | --- | --- |
-| [Geliştirme](Gelistirme) | Ortamı kurma, çalıştırma, denetleme |
+| [Geliştirme](Geli%C5%9Ftirme) | Ortamı kurma, çalıştırma, denetleme |
 | [Mimari](Mimari) | Kodun yapısı ve siteyle iletişim |
-| [Yayınlama](Yayinlama) | Dallar, otomatik derleme, imza anahtarı |
+| [Yayınlama](Yay%C4%B1nlama) | Dallar, otomatik derleme, imza anahtarı |
 
 ## English
 

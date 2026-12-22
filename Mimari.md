@@ -1,5 +1,3 @@
-# Mimari
-
 [English](Architecture)
 
 Uygulamanın kendi sunucusu yoktur; doğrudan tahribat.com ile konuşur.

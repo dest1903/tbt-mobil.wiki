@@ -1,5 +1,3 @@
-# Geliştirme
-
 [English](Development)
 
 ## Gerekenler

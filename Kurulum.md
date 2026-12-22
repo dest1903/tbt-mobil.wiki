@@ -1,5 +1,3 @@
-# Kurulum
-
 [English](Installation)
 
 | | Android | iPhone |

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 [Türkçe](Sorun-Giderme)
 
 ## Installation

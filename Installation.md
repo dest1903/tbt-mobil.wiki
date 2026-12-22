@@ -1,5 +1,3 @@
-# Installation
-
 [Türkçe](Kurulum)
 
 | | Android | iPhone |

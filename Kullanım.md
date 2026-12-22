@@ -1,5 +1,3 @@
-# Kullanım
-
 [English](User-Guide)
 
 **Bu sayfada:** [Giriş](#giriş) · [Sekmeler](#sekmeler) · [Konu okuma](#konu-okuma) · [Yazma](#yazma) · [Mesajlaşma](#mesajlaşma) · [Reels](#reels) · [Üyeler](#üyeler) · [Bildirimler](#bildirimler) · [Görünüm ve kilit](#görünüm-ve-kilit)

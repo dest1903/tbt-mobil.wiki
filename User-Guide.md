@@ -1,6 +1,4 @@
-# User guide
-
-[Türkçe](Kullanim)
+[Türkçe](Kullan%C4%B1m)
 
 **On this page:** [Signing in](#signing-in) · [Tabs](#tabs) · [Reading topics](#reading-topics) · [Writing](#writing) · [Messages](#messages) · [Reels](#reels) · [Members](#members) · [Notifications](#notifications) · [Appearance and lock](#appearance-and-lock)
 
